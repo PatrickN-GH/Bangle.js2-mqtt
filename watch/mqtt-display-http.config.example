@@ -1,0 +1,6 @@
+{
+  "baseUrl": "https://mqtt.example.com",
+  "topic": "home/temp",
+  "pollInterval": 10000,
+  "requestTimeout": 15000
+}

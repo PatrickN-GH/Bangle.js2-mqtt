@@ -1,0 +1,5 @@
+{
+  "id": "mqtt-http",
+  "name": "MQTT HTTP",
+  "src": "mqtt-display-http.app.js"
+}
