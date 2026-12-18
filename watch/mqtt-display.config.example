@@ -1,0 +1,8 @@
+{
+  "clientId": "bangle2-mqtt",
+  "username": "",
+  "password": "",
+  "topic": "home/#",
+  "keepAlive": 60,
+  "reconnectDelay": 5000
+}
